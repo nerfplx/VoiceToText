@@ -1,0 +1,57 @@
+/* Tabs */
+"tab_recordings" = "Записи";
+"tab_record" = "Запись";
+"tab_settings" = "Настройки";
+
+/* Recording View */
+"listening" = "Слушаю…";
+"transcription_preview" = "Предпросмотр текста";
+"select_language" = "Выберите язык";
+"recording_title" = "Название записи";
+"recording_title_placeholder" = "Введите название (необязательно)";
+"save_recording" = "Сохранить запись";
+"save" = "Сохранить";
+"saving" = "Сохранение";
+"discard" = "Удалить";
+"cancel" = "Отмена";
+"edit" = "Редактировать";
+
+/* Recordings List */
+"no_recordings_title" = "Записей нет";
+"no_recordings_subtitle" = "Перейдите на вкладку «Запись» и нажмите кнопку микрофона, чтобы начать";
+"search_prompt" = "Поиск по записям";
+"sort_date_desc" = "Сначала новые";
+"sort_date_asc" = "Сначала старые";
+"sort_title_asc" = "По названию";
+
+/* Detail View */
+"recording" = "Запись";
+"transcription" = "Транскрипция";
+"copy" = "Копировать";
+"copied" = "Скопировано";
+"no_transcription" = "Нет текста";
+"delete_recording" = "Удалить запись";
+"delete_confirmation" = "Это действие нельзя отменить. Запись и аудиофайл будут удалены.";
+"delete" = "Удалить";
+
+/* Settings */
+"settings_app_language" = "Язык интерфейса";
+"settings_recognition" = "Распознавание речи";
+"settings_default_language" = "Язык по умолчанию";
+"settings_preferences" = "Параметры";
+"settings_keep_audio" = "Сохранять аудиофайлы";
+"settings_partial_results" = "Показывать частичный результат";
+"settings_word_highlight" = "Подсветка слов при воспроизведении";
+
+/* Statistics */
+"stats_total_recordings" = "Всего записей";
+"stats_total_duration" = "Общая длительность";
+
+/* Errors */
+"error_title" = "Ошибка";
+"no_permission" = "Нет разрешения на использование микрофона или распознавания речи";
+"recognizer_unavailable" = "Распознавание речи недоступно для выбранного языка";
+
+/* Language restart */
+"language_restart_title" = "Язык изменён";
+"language_restart_message" = "Перезапустите приложение, чтобы изменения вступили в силу";

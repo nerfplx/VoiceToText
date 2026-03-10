@@ -1,0 +1,57 @@
+/* Tabs */
+"tab_recordings" = "Recordings";
+"tab_record" = "Record";
+"tab_settings" = "Settings";
+
+/* Recording View */
+"listening" = "Listening…";
+"transcription_preview" = "Text Preview";
+"select_language" = "Select Language";
+"recording_title" = "Recording Title";
+"recording_title_placeholder" = "Enter title (optional)";
+"save_recording" = "Save Recording";
+"save" = "Save";
+"saving" = "Saving";
+"discard" = "Discard";
+"cancel" = "Cancel";
+"edit" = "Edit";
+
+/* Recordings List */
+"no_recordings_title" = "No Recordings";
+"no_recordings_subtitle" = "Go to the Record tab and tap the microphone button to get started";
+"search_prompt" = "Search recordings";
+"sort_date_desc" = "Newest First";
+"sort_date_asc" = "Oldest First";
+"sort_title_asc" = "By Title";
+
+/* Detail View */
+"recording" = "Recording";
+"transcription" = "Transcription";
+"copy" = "Copy";
+"copied" = "Copied";
+"no_transcription" = "No text";
+"delete_recording" = "Delete Recording";
+"delete_confirmation" = "This action cannot be undone. The recording and audio file will be deleted.";
+"delete" = "Delete";
+
+/* Settings */
+"settings_app_language" = "Interface Language";
+"settings_recognition" = "Speech Recognition";
+"settings_default_language" = "Default Language";
+"settings_preferences" = "Preferences";
+"settings_keep_audio" = "Keep Audio Files";
+"settings_partial_results" = "Show Partial Results";
+"settings_word_highlight" = "Word highlighting during playback";
+
+/* Statistics */
+"stats_total_recordings" = "Total Recordings";
+"stats_total_duration" = "Total Duration";
+
+/* Errors */
+"error_title" = "Error";
+"no_permission" = "No permission to access microphone or speech recognition";
+"recognizer_unavailable" = "Speech recognition is unavailable for the selected language";
+
+/* Language restart */
+"language_restart_title" = "Language Changed";
+"language_restart_message" = "Please restart the app for changes to take effect";
